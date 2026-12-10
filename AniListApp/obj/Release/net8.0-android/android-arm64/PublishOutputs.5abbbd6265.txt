@@ -1,0 +1,4 @@
+D:\Andrija\ICT\III godina\III trim\Android\projekat\AniListApp\AniListApp\bin\Release\net8.0-android\android-arm64\publish\com.companyname.anilistapp-Signed.aab
+D:\Andrija\ICT\III godina\III trim\Android\projekat\AniListApp\AniListApp\bin\Release\net8.0-android\android-arm64\publish\com.companyname.anilistapp.aab
+D:\Andrija\ICT\III godina\III trim\Android\projekat\AniListApp\AniListApp\bin\Release\net8.0-android\android-arm64\publish\com.companyname.anilistapp-Signed.apk
+D:\Andrija\ICT\III godina\III trim\Android\projekat\AniListApp\AniListApp\bin\Release\net8.0-android\android-arm64\publish\_Microsoft.Android.Resource.Designer.dll

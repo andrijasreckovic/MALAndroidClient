@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="AniListApp.SearchMangaPage"
+             xmlns:local="clr-namespace:AniListApp.ViewModels"
+             xmlns:cmp="clr-namespace:AniListApp.Components"             
+             Title="SearchMangaPage">
+    <ContentPage.BindingContext>
+        <local:SearchMangaPageViewModel/>
+    </ContentPage.BindingContext>
+
+    <Grid>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*" />
+        </Grid.RowDefinitions>
+
+        <VerticalStackLayout Grid.Row="0">
+            <Label 
+                    Text="Search manga:"
+                    VerticalOptions="Center" 
+                    HorizontalOptions="Center" />
+
+            <SearchBar Text="{Binding Keyword.Value}" Placeholder="Solo leveling..."/>
+        </VerticalStackLayout>
+
+        <CollectionView ItemsSource="{Binding MangaList}" Grid.Row="1">
+
+            <CollectionView.ItemTemplate>
+                <DataTemplate>
+                    <cmp:ItemComponent ItemType="manga" Id="{Binding Id}" Image="{Binding Image}" Title="{Binding Title}" Score="{Binding Score}" Rank="{Binding Rank}"/>
+                </DataTemplate>
+            </CollectionView.ItemTemplate>
+
+        </CollectionView>
+
+    </Grid>
+   
+</ContentPage>

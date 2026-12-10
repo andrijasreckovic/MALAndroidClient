@@ -1,0 +1,111 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="AniListApp.ItemDetailsPage"
+             x:Name="Self"
+             Title="ItemDetailsPage">
+    <ScrollView BindingContext="{x:Reference Self}">
+        
+        <VerticalStackLayout>
+            
+            <Label 
+                Text="{Binding Title}"
+                FontSize="30"
+                VerticalOptions="Center" 
+                HorizontalOptions="Center"
+                Margin="0, 20, 0, 0"/>
+
+            <VerticalStackLayout HorizontalOptions="Center" Margin="0, 10, 0 , 30">
+                <Border Stroke="#3b6ebf" StrokeThickness="5">
+                    <Image Source="{Binding Image}" WidthRequest="250" HorizontalOptions="Center" Aspect="AspectFit" />
+                </Border>
+            </VerticalStackLayout>
+
+            <VerticalStackLayout HorizontalOptions="Center">
+
+                <Button
+                    Text="Add to list"
+                    BackgroundColor="#3b6ebf"
+                    WidthRequest="150"
+                    IsVisible="{Binding AddedAnime.Value}"
+                    Clicked="AddItemAnime" />
+
+                <Button
+                    Text="Add to list"
+                    BackgroundColor="#3b6ebf"
+                    WidthRequest="150"
+                    IsVisible="{Binding AddedManga.Value}"
+                    Clicked="AddItemManga" />
+
+                <Button
+                    Text="Edit"
+                    BackgroundColor="#3b6ebf"
+                    IsVisible="{Binding EditedAnime.Value}"
+                    WidthRequest="100"
+                    Clicked="EditItemAnime" />
+
+                <Button
+                    Text="Edit"
+                    BackgroundColor="#3b6ebf"
+                    IsVisible="{Binding EditedManga.Value}"
+                    WidthRequest="100"
+                    Clicked="EditItemManga" />
+
+            </VerticalStackLayout>
+            
+            <Label
+                Text="{Binding Score}"
+                FontSize="20" 
+                Margin="20, 5"/>
+
+            <Label
+                Text="{Binding Rank}"
+                FontSize="20" 
+                Margin="20, 5"/>
+
+            <Label
+                Text="{Binding Status}"
+                FontSize="20" 
+                Margin="20, 5"/>
+
+            <Label
+                Text="{Binding NumEpisodes}"
+                FontSize="20" 
+                Margin="20, 5"/>
+
+            <Label
+                Text="{Binding StartDate}"
+                FontSize="20" 
+                Margin="20, 5"/>
+
+            <Label
+                Text="{Binding EndDate}"
+                FontSize="20" 
+                Margin="20, 5"/>
+
+            <Label
+                Text="{Binding Synopsis}"
+                FontSize="15" 
+                Margin="10, 5"/>
+
+            <Label
+                Text="{Binding Genres}"
+                FontSize="20" 
+                Margin="20, 5, 20, 0"/>
+
+            <Label
+                Text="{Binding Studios}"
+                FontSize="20" 
+                Margin="20, 5"/>
+
+            <Button
+                Text="Close"
+                BackgroundColor="#eb6363"
+                WidthRequest="100"
+                Margin="0, 20"
+                Clicked="CloseModal" />
+
+        </VerticalStackLayout>
+        
+    </ScrollView>
+</ContentPage>

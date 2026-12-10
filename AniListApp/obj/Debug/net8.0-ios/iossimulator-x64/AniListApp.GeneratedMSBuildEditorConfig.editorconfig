@@ -1,0 +1,119 @@
+is_global = true
+build_property.EnableAotAnalyzer = 
+build_property.EnableSingleFileAnalyzer = 
+build_property.EnableTrimAnalyzer = false
+build_property.IncludeAllContentForSelfExtract = 
+build_property.TargetFramework = net8.0-ios
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = 
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = false
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = AniListApp
+build_property.ProjectDir = D:\Andrija\ICT\III godina\III trim\Android\projekat\AniListApp\AniListApp\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+
+[D:/Andrija/ICT/III godina/III trim/Android/projekat/AniListApp/AniListApp/App.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = AniListApp.App.xaml
+build_metadata.AdditionalFiles.TargetPath = App.xaml
+build_metadata.AdditionalFiles.RelativePath = App.xaml
+
+[D:/Andrija/ICT/III godina/III trim/Android/projekat/AniListApp/AniListApp/AppShell.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = AniListApp.AppShell.xaml
+build_metadata.AdditionalFiles.TargetPath = AppShell.xaml
+build_metadata.AdditionalFiles.RelativePath = AppShell.xaml
+
+[D:/Andrija/ICT/III godina/III trim/Android/projekat/AniListApp/AniListApp/Components/ItemComponent.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = AniListApp.Components.ItemComponent.xaml
+build_metadata.AdditionalFiles.TargetPath = Components\ItemComponent.xaml
+build_metadata.AdditionalFiles.RelativePath = Components\ItemComponent.xaml
+
+[D:/Andrija/ICT/III godina/III trim/Android/projekat/AniListApp/AniListApp/Components/LoginComponent.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = AniListApp.Components.LoginComponent.xaml
+build_metadata.AdditionalFiles.TargetPath = Components\LoginComponent.xaml
+build_metadata.AdditionalFiles.RelativePath = Components\LoginComponent.xaml
+
+[D:/Andrija/ICT/III godina/III trim/Android/projekat/AniListApp/AniListApp/ItemDetailsPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = AniListApp.ItemDetailsPage.xaml
+build_metadata.AdditionalFiles.TargetPath = ItemDetailsPage.xaml
+build_metadata.AdditionalFiles.RelativePath = ItemDetailsPage.xaml
+
+[D:/Andrija/ICT/III godina/III trim/Android/projekat/AniListApp/AniListApp/MyAnimePage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = AniListApp.MyAnimePage.xaml
+build_metadata.AdditionalFiles.TargetPath = MyAnimePage.xaml
+build_metadata.AdditionalFiles.RelativePath = MyAnimePage.xaml
+
+[D:/Andrija/ICT/III godina/III trim/Android/projekat/AniListApp/AniListApp/MyMangaPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = AniListApp.MyMangaPage.xaml
+build_metadata.AdditionalFiles.TargetPath = MyMangaPage.xaml
+build_metadata.AdditionalFiles.RelativePath = MyMangaPage.xaml
+
+[D:/Andrija/ICT/III godina/III trim/Android/projekat/AniListApp/AniListApp/MyProfilePage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = AniListApp.MyProfilePage.xaml
+build_metadata.AdditionalFiles.TargetPath = MyProfilePage.xaml
+build_metadata.AdditionalFiles.RelativePath = MyProfilePage.xaml
+
+[D:/Andrija/ICT/III godina/III trim/Android/projekat/AniListApp/AniListApp/Resources/Styles/Colors.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = AniListApp.Resources.Styles.Colors.xaml
+build_metadata.AdditionalFiles.TargetPath = Resources\Styles\Colors.xaml
+build_metadata.AdditionalFiles.RelativePath = Resources\Styles\Colors.xaml
+
+[D:/Andrija/ICT/III godina/III trim/Android/projekat/AniListApp/AniListApp/Resources/Styles/Styles.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = AniListApp.Resources.Styles.Styles.xaml
+build_metadata.AdditionalFiles.TargetPath = Resources\Styles\Styles.xaml
+build_metadata.AdditionalFiles.RelativePath = Resources\Styles\Styles.xaml
+
+[D:/Andrija/ICT/III godina/III trim/Android/projekat/AniListApp/AniListApp/SearchAnimePage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = AniListApp.SearchAnimePage.xaml
+build_metadata.AdditionalFiles.TargetPath = SearchAnimePage.xaml
+build_metadata.AdditionalFiles.RelativePath = SearchAnimePage.xaml
+
+[D:/Andrija/ICT/III godina/III trim/Android/projekat/AniListApp/AniListApp/SearchMangaPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = AniListApp.SearchMangaPage.xaml
+build_metadata.AdditionalFiles.TargetPath = SearchMangaPage.xaml
+build_metadata.AdditionalFiles.RelativePath = SearchMangaPage.xaml
+
+[D:/Andrija/ICT/III godina/III trim/Android/projekat/AniListApp/AniListApp/SeasonalAnimePage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = AniListApp.SeasonalAnimePage.xaml
+build_metadata.AdditionalFiles.TargetPath = SeasonalAnimePage.xaml
+build_metadata.AdditionalFiles.RelativePath = SeasonalAnimePage.xaml
+
+[D:/Andrija/ICT/III godina/III trim/Android/projekat/AniListApp/AniListApp/StartPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = AniListApp.StartPage.xaml
+build_metadata.AdditionalFiles.TargetPath = StartPage.xaml
+build_metadata.AdditionalFiles.RelativePath = StartPage.xaml
+
+[D:/Andrija/ICT/III godina/III trim/Android/projekat/AniListApp/AniListApp/TopAnimePage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = AniListApp.TopAnimePage.xaml
+build_metadata.AdditionalFiles.TargetPath = TopAnimePage.xaml
+build_metadata.AdditionalFiles.RelativePath = TopAnimePage.xaml
+
+[D:/Andrija/ICT/III godina/III trim/Android/projekat/AniListApp/AniListApp/TopMangaPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = AniListApp.TopMangaPage.xaml
+build_metadata.AdditionalFiles.TargetPath = TopMangaPage.xaml
+build_metadata.AdditionalFiles.RelativePath = TopMangaPage.xaml
+
+[D:/Andrija/ICT/III godina/III trim/Android/projekat/AniListApp/AniListApp/UpdateItemPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = AniListApp.UpdateItemPage.xaml
+build_metadata.AdditionalFiles.TargetPath = UpdateItemPage.xaml
+build_metadata.AdditionalFiles.RelativePath = UpdateItemPage.xaml

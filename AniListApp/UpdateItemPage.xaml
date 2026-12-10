@@ -1,0 +1,72 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="AniListApp.UpdateItemPage"
+             x:Name="Self"
+             Title="UpdateItemPage">
+
+    <ScrollView>
+        <VerticalStackLayout BindingContext="{x:Reference Self}">
+
+            <Label 
+            Text="{Binding Title}"
+            Margin="0, 20, 0, 0"
+            FontSize="30"
+            VerticalOptions="Center" 
+            HorizontalOptions="Center" />
+
+            <VerticalStackLayout HorizontalOptions="Center" Margin="0, 10, 0 , 30">
+                <Border Stroke="#3b6ebf" StrokeThickness="3">
+                    <Image Source="{Binding Image}" HeightRequest="250" HorizontalOptions="Center" Aspect="AspectFit" />
+                </Border>
+            </VerticalStackLayout>
+
+            <VerticalStackLayout Margin="20, 0, 20, 20">
+
+                <Label Text="Select score:" />
+                <Picker
+                BackgroundColor="AliceBlue"
+                WidthRequest="300"
+                ItemsSource="{Binding ItemScore}"
+                SelectedItem="{Binding SelectedScore}"/>
+
+                <Label Text="Choose status:" Margin="0, 20, 0, 0"/>
+                <Picker
+                BackgroundColor="AliceBlue"
+                WidthRequest="300"
+                ItemsSource="{Binding ItemStatus}"
+                SelectedItem="{Binding SelectedStatus}"/>
+
+            </VerticalStackLayout>
+
+            <HorizontalStackLayout HorizontalOptions="Center" Margin="0, 20, 0, 30">
+
+                <Button
+            Text="{Binding BtnType}"
+            BackgroundColor="#3b6ebf"
+            WidthRequest="100"
+            Clicked="EditItem" 
+            Margin="20, 0" />
+
+                <Button
+            Text="Cancel"
+            BackgroundColor="#eb6363"
+            WidthRequest="100"
+            Clicked="CancelEdit" 
+            Margin="20, 0" />
+
+            </HorizontalStackLayout>
+
+            <Label Text="Delete from list:" IsVisible="{Binding Deleteable.Value}" HorizontalOptions="Center" FontSize="20" Margin="0, 20"/>
+            <Button
+            Text="Delete"
+            BackgroundColor="#de2007"
+            WidthRequest="100"
+            IsVisible="{Binding Deleteable.Value}"
+            Clicked="DeleteItem"
+            Margin="0, 0, 0, 30" />
+
+        </VerticalStackLayout>
+    </ScrollView>
+    
+</ContentPage>

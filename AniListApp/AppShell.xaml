@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<Shell
+    x:Class="AniListApp.AppShell"
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    xmlns:local="clr-namespace:AniListApp"
+    Shell.FlyoutBehavior="Flyout"
+    Shell.TabBarUnselectedColor="Black"
+    Shell.TabBarTitleColor="#3b6ebf"
+    Shell.TabBarForegroundColor="#3b6ebf">
+
+    <FlyoutItem Title="Anime">
+        <ShellContent
+            Title="TopAnime"
+            ContentTemplate="{DataTemplate local:TopAnimePage}"/>
+        <ShellContent
+            Title="SeasonalAnime"
+            ContentTemplate="{DataTemplate local:SeasonalAnimePage}"/>
+        <ShellContent
+            Title="SearchAnime"
+            ContentTemplate="{DataTemplate local:SearchAnimePage}"/>
+        <ShellContent
+            Title="MyAnime"
+            ContentTemplate="{DataTemplate local:MyAnimePage}"/>
+    </FlyoutItem>
+
+    <FlyoutItem Title="Manga">
+        <ShellContent
+            Title="TopManga"
+            ContentTemplate="{DataTemplate local:TopMangaPage}"/>
+        <ShellContent
+            Title="SearchManga"
+            ContentTemplate="{DataTemplate local:SearchMangaPage}"/>
+        <ShellContent
+            Title="MyManga"
+            ContentTemplate="{DataTemplate local:MyMangaPage}"/>
+    </FlyoutItem>
+
+    <FlyoutItem Title="Profile">
+        <ShellContent
+            Title="MyProfile"
+            ContentTemplate="{DataTemplate local:MyProfilePage}"/>
+        <ShellContent
+            Title="MyAnime"
+            ContentTemplate="{DataTemplate local:MyAnimePage}"/>
+        <ShellContent
+            Title="MyManga"
+            ContentTemplate="{DataTemplate local:MyMangaPage}"/>
+    </FlyoutItem>
+
+    <Shell.FlyoutFooter>
+        <Button
+            Text="Log Out"
+            FontSize="Medium"
+            BackgroundColor="#3b6ebf"
+            Clicked="LogOutCommand" />
+    </Shell.FlyoutFooter>
+    
+</Shell>
